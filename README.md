@@ -15,6 +15,14 @@ creative assets, AI agent skills, practical tools, templates, and curated resour
 - 📐 **Templates** — startup templates, online business templates, and reusable workflows
 - 📚 **Resources** — tutorials, curated lists, guides, and industry knowledge
 
+## 中文说明
+
+- 🎨 **视觉素材** — 壁纸、画面与设计资源
+- 🤖 **Agent 技能** — 可复用的 AI 技能与 AI 工作流
+- 🛠️ **实用工具** — AI 自动化脚本与辅助工具
+- 📐 **模板** — 创业模板、网赚模板与可复用流程
+- 📚 **参考资源** — 教程、精选清单、指南与各行业知识
+
 <div align="center">
 
 The good things ahead are still being built.
