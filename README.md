@@ -1,25 +1,23 @@
 <div align="center">
 
-# 你好，不必记住我是谁，HOHO 👋
+# Hi, No Matter who I am, HOHO 👋
 
-世间好物，应被收集，被使用，也被交到下一个人手里。
-
-我整理创意素材、Agent 技能、实用工具、模板，
-以及一条条经过梳理、可以接着走下去的参考路径。
+I collect, build, and share things worth using, keeping, and passing on —
+creative assets, AI agent skills, practical tools, templates, and curated resources.
 
 </div>
 
-## 分享内容
+## What I share
 
-- 🎨 **视觉素材** — 壁纸、画面与设计资源
-- 🤖 **Agent 技能** — 可复用的 AI 技能与 AI 工作流
-- 🛠️ **实用工具** — AI 自动化脚本与辅助工具
-- 📐 **模板** — 创业模板、网赚模板与可复用流程
-- 📚 **参考资源** — 教程、精选清单、指南与各行业知识
+- 🎨 **Creative Assets** — wallpapers, visuals, and design resources
+- 🤖 **Agent Skills** — reusable AI skills and AI workflows
+- 🛠️ **Tools & Utilities** — AI automation scripts and helper tools
+- 📐 **Templates** — startup templates, online business templates, and reusable workflows
+- 📚 **Resources** — tutorials, curated lists, guides, and industry knowledge
 
 <div align="center">
 
-前方仍有好物，正在慢慢生长。
+The good things ahead are still being built.
 
 **AI, it's possible.** 🚀
 
