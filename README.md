@@ -27,6 +27,6 @@ creative assets, AI agent skills, practical tools, templates, and curated resour
 
 The good things ahead are still being built.
 
-**AI, it's possible.** 🚀
+**AI it possible.** 🚀
 
 </div>
