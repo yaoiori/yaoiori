@@ -23,6 +23,11 @@ creative assets, AI agent skills, practical tools, templates, and curated resour
 - 📐 **模板** — 创业模板、网赚模板与可复用流程
 - 📚 **参考资源** — 教程、精选清单、指南与各行业知识
 
+## Contact
+
+- 📍 位置 / Location: Shanghai
+- 📧 反馈邮箱 / Feedback: [77308456@qq.com](mailto:77308456@qq.com)
+
 <div align="center">
 
 The good things ahead are still being built.
